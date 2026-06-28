@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Takshila Enterprise – Premium Handcrafted Furniture & Wooden Décor from Jodhpur, Rajasthan. Export Quality. Custom Orders Welcome."/>
+  <meta name="keywords" content="handcrafted furniture, wooden furniture, Jodhpur furniture, Rajasthan handicraft, wooden decor, export furniture India"/>
+  <meta property="og:title" content="Takshila Enterprise – Crafted By Hands. Designed For Generations."/>
+  <meta property="og:description" content="Premium handcrafted wooden furniture and décor from Jodhpur, Rajasthan."/>
+  <title>Takshila Enterprise | Premium Handcrafted Furniture & Décor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <svg class="loader-logo" viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <text x="0" y="44" font-family="Cormorant Garamond" font-size="42" fill="#C9A96E" letter-spacing="2">T</text>
+        <path d="M30 45 Q60 10 90 45" stroke="#C9A96E" stroke-width="1.5" fill="none" stroke-dasharray="100" stroke-dashoffset="100" class="loader-arc"/>
+      </svg>
+      <p class="loader-text">TAKSHILA ENTERPRISE</p>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-t">T</span><span class="logo-text">AKSHILA</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#products" class="nav-link">Products</a></li>
+      <li><a href="#collections" class="nav-link">Collections</a></li>
+      <li><a href="#manufacturing" class="nav-link">Craft Process</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get Quote</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-texture"></div>
+      <div class="hero-overlay"></div>
+      <!-- Floating wood grain orbs -->
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-fade">Jodhpur · Rajasthan · Est. 2026</div>
+      <h1 class="hero-headline">
+        <span class="line-wrap"><span class="line reveal-up">Crafted By Hands.</span></span>
+        <span class="line-wrap"><em class="line reveal-up delay-1">Designed For</em></span>
+        <span class="line-wrap"><span class="line reveal-up delay-2">Generations.</span></span>
+      </h1>
+      <p class="hero-sub reveal-fade delay-3">
+        Premium handcrafted wooden furniture &amp; décor — built with heritage techniques, finished to world-class standards. Wholesale &amp; Export Ready.
+      </p>
+      <div class="hero-btns reveal-fade delay-4">
+        <a href="#products" class="btn-primary magnetic">Explore Collection</a>
+        <a href="#contact" class="btn-outline magnetic">Request Catalogue</a>
+      </div>
+      <div class="hero-stats reveal-fade delay-5">
+        <div class="stat"><span class="stat-num" data-target="500">0</span><span>+</span><p>Products</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="15">0</span><span>+</span><p>Years Craft</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="20">0</span><span>+</span><p>Countries</p></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Wooden Tables</span><span class="dot">✦</span>
+      <span>Handcrafted Chairs</span><span class="dot">✦</span>
+      <span>Wall Décor</span><span class="dot">✦</span>
+      <span>Luxury Cabinets</span><span class="dot">✦</span>
+      <span>Export Quality</span><span class="dot">✦</span>
+      <span>Custom Orders</span><span class="dot">✦</span>
+      <span>Hotel Furniture</span><span class="dot">✦</span>
+      <span>Restaurant Furniture</span><span class="dot">✦</span>
+      <span>Home Décor</span><span class="dot">✦</span>
+      <span>Rustic Collections</span><span class="dot">✦</span>
+      <!-- Duplicate for seamless loop -->
+      <span>Wooden Tables</span><span class="dot">✦</span>
+      <span>Handcrafted Chairs</span><span class="dot">✦</span>
+      <span>Wall Décor</span><span class="dot">✦</span>
+      <span>Luxury Cabinets</span><span class="dot">✦</span>
+      <span>Export Quality</span><span class="dot">✦</span>
+      <span>Custom Orders</span><span class="dot">✦</span>
+      <span>Hotel Furniture</span><span class="dot">✦</span>
+      <span>Restaurant Furniture</span><span class="dot">✦</span>
+      <span>Home Décor</span><span class="dot">✦</span>
+      <span>Rustic Collections</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section id="products" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow reveal-fade">Our Craftsmanship</span>
+        <h2 class="section-title reveal-up">Handpicked Collections</h2>
+        <p class="section-sub reveal-fade">Each piece is individually crafted by skilled artisans using sustainably sourced wood and time-honoured techniques.</p>
+      </div>
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal-fade">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="furniture">Furniture</button>
+        <button class="filter-btn" data-filter="decor">Home Décor</button>
+        <button class="filter-btn" data-filter="hotel">Hotel &amp; Restaurant</button>
+        <button class="filter-btn" data-filter="outdoor">Outdoor</button>
+        <button class="filter-btn" data-filter="custom">Custom</button>
+      </div>
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+
+        <div class="product-card" data-category="furniture">
+          <div class="product-img-wrap">
+            <div class="product-imgs">
+              <div class="product-img active" style="background: linear-gradient(135deg,#8B5E3C,#C9A96E 60%,#E8D5B7);">
+                <div class="wood-pattern"></div>
+                <div class="product-icon">🪑</div>
+              </div>
+            </div>
+            <div class="product-badge">Bestseller</div>
+            <div class="product-overlay">
+              <a href="#contact" class="overlay-btn">Get Quote</a>
+              <a href="https://wa.me/918619967473?text=Hi%2C%20I%20am%20interested%20in%20Rustic%20Dining%20Table" class="overlay-btn whatsapp" target="_blank">WhatsApp</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Furniture</span>
+            <h3 class="product-name">Rustic Dining Table</h3>
+            <p class="product-desc">Solid sheesham wood dining table with hand-carved legs and natural oil finish.</p>
+            <div class="product-meta">
+              <span class="meta-tag">Sheesham Wood</span>
+              <span class="meta-tag">Custom Size</span>
+              <span class="stock in-stock">● In Stock</span>
+            </div>
+            <div class="product-footer">
+              <span class="moq">MOQ: 5 Pcs</span>
+              <a href="#contact" class="quote-btn">Request Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="furniture">
+          <div class="product-img-wrap">
+            <div class="product-imgs">
+              <div class="product-img active" style="background: linear-gradient(135deg,#5C4033,#8B6914 60%,#D4A843);">
+                <div class="wood-pattern"></div>
+                <div class="product-icon">🪑</div>
+              </div>
+            </div>
+            <div class="product-badge new">New</div>
+            <div class="product-overlay">
+              <a href="#contact" class="overlay-btn">Get Quote</a>
+              <a href="https://wa.me/918619967473?text=Hi%2C%20I%20am%20interested%20in%20Royal%20Arm%20Chair" class="overlay-btn whatsapp" target="_blank">WhatsApp</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Furniture</span>
+            <h3 class="product-name">Royal Arm Chair</h3>
+            <p class="product-desc">Elegantly carved armchair with walnut finish, upholstery-ready. Ideal for luxury hospitality.</p>
+            <div class="product-meta">
+              <span class="meta-tag">Walnut Finish</span>
+              <span class="meta-tag">Export Ready</span>
+              <span class="stock in-stock">● In Stock</span>
+            </div>
+            <div class="product-footer">
+              <span class="moq">MOQ: 10 Pcs</span>
+              <a href="#contact" class="quote-btn">Request Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="decor">
+          <div class="product-img-wrap">
+            <div class="product-imgs">
+              <div class="product-img active" style="background: linear-gradient(135deg,#9E6B4A,#D4956A 60%,#F0D5B0);">
+                <div class="wood-pattern"></div>
+                <div class="product-icon">🎨</div>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <a href="#contact" class="overlay-btn">Get Quote</a>
+              <a href="https://wa.me/918619967473?text=Hi%2C%20I%20am%20interested%20in%20Carved%20Wall%20Panel" class="overlay-btn whatsapp" target="_blank">WhatsApp</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Wall Décor</span>
+            <h3 class="product-name">Carved Wall Panel</h3>
+            <p class="product-desc">Intricate geometric pattern wall panels hand-chiselled by master craftsmen. Available in various sizes.</p>
+            <div class="product-meta">
+              <span class="meta-tag">Mango Wood</span>
+              <span class="meta-tag">Customizable</span>
+              <span class="stock in-stock">● In Stock</span>
+            </div>
+            <div class="product-footer">
+              <span class="moq">MOQ: 20 Pcs</span>
+              <a href="#contact" class="quote-btn">Request Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="furniture">
+          <div class="product-img-wrap">
+            <div class="product-imgs">
+              <div class="product-img active" style="background: linear-gradient(135deg,#6B4F3A,#A0784F 60%,#D9BC9B);">
+                <div class="wood-pattern"></div>
+                <div class="product-icon">🗄️</div>
+              </div>
+            </div>
+            <div class="product-badge">Popular</div>
+            <div class="product-overlay">
+              <a href="#contact" class="overlay-btn">Get Quote</a>
+              <a href="https://wa.me/918619967473?text=Hi%2C%20I%20am%20interested%20in%20Heritage%20Cabinet" class="overlay-btn whatsapp" target="_blank">WhatsApp</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Storage</span>
+            <h3 class="product-name">Heritage Cabinet</h3>
+            <p class="product-desc">Traditional Rajasthani motif cabinet with brass fittings. Perfect for boutique hotels and home décor.</p>
+            <div class="product-meta">
+              <span class="meta-tag">Solid Wood</span>
+              <span class="meta-tag">Brass Fittings</span>
+              <span class="stock low-stock">● Low Stock</span>
+            </div>
+            <div class="product-footer">
+              <span class="moq">MOQ: 3 Pcs</span>
+              <a href="#contact" class="quote-btn">Request Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="hotel">
+          <div class="product-img-wrap">
+            <div class="product-imgs">
+              <div class="product-img active" style="background: linear-gradient(135deg,#4A3728,#7D5A3C 60%,#C4A882);">
+                <div class="wood-pattern"></div>
+                <div class="product-icon">🍽️</div>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <a href="#contact" class="overlay-btn">Get Quote</a>
+              <a href="https://wa.me/918619967473?text=Hi%2C%20I%20am%20interested%20in%20Restaurant%20Furniture%20Set" class="overlay-btn whatsapp" target="_blank">WhatsApp</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Restaurant</span>
+            <h3 class="product-name">Restaurant Furniture Set</h3>
+            <p class="product-desc">Complete dining sets for restaurants — tables, chairs, and barstools in matching finish. Bulk orders available.</p>
+            <div class="product-meta">
+              <span class="meta-tag">Teak Wood</span>
+              <span class="meta-tag">Bulk Order</span>
+              <span class="stock in-stock">● In Stock</span>
+            </div>
+            <div class="product-footer">
+              <span class="moq">MOQ: 50 Sets</span>
+              <a href="#contact" class="quote-btn">Request Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="decor">
+          <div class="product-img-wrap">
+            <div class="product-imgs">
+              <div class="product-img active" style="background: linear-gradient(135deg,#7A5C3E,#B88A5A 60%,#E6CFA4);">
+                <div class="wood-pattern"></div>
+                <div class="product-icon">🏺</div>
+              </div>
+            </div>
+            <div class="product-badge export">Export</div>
+            <div class="product-overlay">
+              <a href="#contact" class="overlay-btn">Get Quote</a>
+              <a href="https://wa.me/918619967473?text=Hi%2C%20I%20am%20interested%20in%20Decorative%20Art%20Pieces" class="overlay-btn whatsapp" target="_blank">WhatsApp</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Art &amp; Décor</span>
+            <h3 class="product-name">Decorative Art Pieces</h3>
+            <p class="product-desc">Handturned wooden bowls, sculptures, and showpieces. Each piece is unique. Export quality packaging.</p>
+            <div class="product-meta">
+              <span class="meta-tag">Hand-Turned</span>
+              <span class="meta-tag">Export Quality</span>
+              <span class="stock in-stock">● In Stock</span>
+            </div>
+            <div class="product-footer">
+              <span class="moq">MOQ: 50 Pcs</span>
+              <a href="#contact" class="quote-btn">Request Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="outdoor">
+          <div class="product-img-wrap">
+            <div class="product-imgs">
+              <div class="product-img active" style="background: linear-gradient(135deg,#3D5A3E,#6B8F52 60%,#B8C9A2);">
+                <div class="wood-pattern"></div>
+                <div class="product-icon">🌿</div>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <a href="#contact" class="overlay-btn">Get Quote</a>
+              <a href="https://wa.me/918619967473?text=Hi%2C%20I%20am%20interested%20in%20Garden%20Furniture%20Set" class="overlay-btn whatsapp" target="_blank">WhatsApp</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Outdoor</span>
+            <h3 class="product-name">Garden Furniture Set</h3>
+            <p class="product-desc">Weather-resistant outdoor furniture set with teak and acacia options. UV-treated for lasting beauty.</p>
+            <div class="product-meta">
+              <span class="meta-tag">Teak / Acacia</span>
+              <span class="meta-tag">UV Treated</span>
+              <span class="stock made-to-order">● Made to Order</span>
+            </div>
+            <div class="product-footer">
+              <span class="moq">MOQ: 10 Sets</span>
+              <a href="#contact" class="quote-btn">Request Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="custom">
+          <div class="product-img-wrap">
+            <div class="product-imgs">
+              <div class="product-img active" style="background: linear-gradient(135deg,#8C6B3E,#C9A96E 60%,#F5ECD5);">
+                <div class="wood-pattern"></div>
+                <div class="product-icon">✏️</div>
+              </div>
+            </div>
+            <div class="product-badge" style="background:#2C3E2D;">Custom</div>
+            <div class="product-overlay">
+              <a href="#contact" class="overlay-btn">Get Quote</a>
+              <a href="https://wa.me/918619967473?text=Hi%2C%20I%20want%20a%20custom%20wooden%20product" class="overlay-btn whatsapp" target="_blank">WhatsApp</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Custom Orders</span>
+            <h3 class="product-name">Custom Wooden Products</h3>
+            <p class="product-desc">Have a design in mind? Share your dimensions, material preference, and finish — we'll craft it exactly as you envision.</p>
+            <div class="product-meta">
+              <span class="meta-tag">Any Wood</span>
+              <span class="meta-tag">Any Design</span>
+              <span class="stock in-stock">● Available</span>
+            </div>
+            <div class="product-footer">
+              <span class="moq">MOQ: Negotiable</span>
+              <a href="#contact" class="quote-btn">Request Quote</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- Load More -->
+      <div class="load-more-wrap reveal-fade">
+        <button class="btn-outline" id="loadMoreBtn">View All Products</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COLLECTIONS SHOWCASE ========== -->
+  <section id="collections" class="section collections-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow reveal-fade">Curated for Every Space</span>
+        <h2 class="section-title reveal-up">Signature Collections</h2>
+      </div>
+      <div class="collections-grid">
+        <div class="collection-card large reveal-up">
+          <div class="coll-bg" style="background:linear-gradient(135deg,#3B2A1A,#7A5533 60%,#C9A96E);">
+            <div class="coll-icon">🏛️</div>
+          </div>
+          <div class="coll-content">
+            <h3>Luxury Living</h3>
+            <p>Heirloom-quality pieces for discerning interiors</p>
+            <a href="#contact" class="coll-link">Explore →</a>
+          </div>
+        </div>
+        <div class="collection-card reveal-up delay-1">
+          <div class="coll-bg" style="background:linear-gradient(135deg,#2C3E2D,#4A6741 60%,#8FB58A);">
+            <div class="coll-icon">🌾</div>
+          </div>
+          <div class="coll-content">
+            <h3>Rustic &amp; Natural</h3>
+            <p>Raw wood beauty with earthy finishes</p>
+            <a href="#contact" class="coll-link">Explore →</a>
+          </div>
+        </div>
+        <div class="collection-card reveal-up delay-2">
+          <div class="coll-bg" style="background:linear-gradient(135deg,#5A3A2A,#8B6040 60%,#D4A870);">
+            <div class="coll-icon">🏨</div>
+          </div>
+          <div class="coll-content">
+            <h3>Hotel &amp; Hospitality</h3>
+            <p>Bulk-ready furniture for premium properties</p>
+            <a href="#contact" class="coll-link">Explore →</a>
+          </div>
+        </div>
+        <div class="collection-card reveal-up delay-1">
+          <div class="coll-bg" style="background:linear-gradient(135deg,#7A4F2A,#B8894A 60%,#E6C882);">
+            <div class="coll-icon">📦</div>
+          </div>
+          <div class="coll-content">
+            <h3>Export Premium</h3>
+            <p>World-standard packaging &amp; certifications</p>
+            <a href="#contact" class="coll-link">Explore →</a>
+          </div>
+        </div>
+        <div class="collection-card reveal-up delay-2">
+          <div class="coll-bg" style="background:linear-gradient(135deg,#3E3020,#7A6040 60%,#C4A878);">
+            <div class="coll-icon">✏️</div>
+          </div>
+          <div class="coll-content">
+            <h3>Custom Creations</h3>
+            <p>Your vision, our craftsmen's hands</p>
+            <a href="#contact" class="coll-link">Explore →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MANUFACTURING PROCESS ========== -->
+  <section id="manufacturing" class="section mfg-section">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-eyebrow reveal-fade">From Forest to Your Door</span>
+        <h2 class="section-title reveal-up">The Craft Journey</h2>
+        <p class="section-sub reveal-fade">Every piece passes through 10 stages of meticulous craftsmanship before it reaches you.</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step reveal-left">
+          <div class="step-num">01</div>
+          <div class="step-icon">🌳</div>
+          <div class="step-content">
+            <h3>Raw Wood Selection</h3>
+            <p>Only sustainably sourced, kiln-dried timber is selected — sheesham, teak, mango, or acacia.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-right">
+          <div class="step-num">02</div>
+          <div class="step-icon">📐</div>
+          <div class="step-content">
+            <h3>Design &amp; Planning</h3>
+            <p>Our designers sketch each piece, calculating proportions, joinery, and finish to perfection.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-left">
+          <div class="step-num">03</div>
+          <div class="step-icon">🪚</div>
+          <div class="step-content">
+            <h3>Cutting &amp; Shaping</h3>
+            <p>Precision cutting using both traditional hand tools and modern machinery for exact dimensions.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-right">
+          <div class="step-num">04</div>
+          <div class="step-icon">🔨</div>
+          <div class="step-content">
+            <h3>Carving &amp; Detailing</h3>
+            <p>Master artisans hand-carve intricate patterns, motifs, and textures into every piece.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-left">
+          <div class="step-num">05</div>
+          <div class="step-icon">🎨</div>
+          <div class="step-content">
+            <h3>Sanding &amp; Finishing</h3>
+            <p>Multiple rounds of sanding, staining, and polishing create a surface worthy of a premium brand.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-right">
+          <div class="step-num">06</div>
+          <div class="step-icon">✅</div>
+          <div class="step-content">
+            <h3>Quality Check &amp; Dispatch</h3>
+            <p>Each piece is inspected, photographed, and packed in export-quality materials for safe delivery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section about-section">
+    <div class="container about-grid">
+      <div class="about-visual reveal-left">
+        <div class="about-img-main">
+          <div class="about-img-inner">
+            <div class="about-art">
+              <div class="art-ring r1"></div>
+              <div class="art-ring r2"></div>
+              <div class="art-ring r3"></div>
+              <div class="art-center">🏺</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-img-accent">
+          <span class="accent-year">Est.</span>
+          <span class="accent-num">2015</span>
+        </div>
+      </div>
+      <div class="about-content reveal-right">
+        <span class="section-eyebrow">Our Story</span>
+        <h2 class="section-title left">Where Heritage Meets Modern Craft</h2>
+        <p class="about-para">Takshila Enterprise was born in the artisan heartland of Jodhpur — a city whose craftsmen have shaped wood into art for over five centuries. We carry that legacy forward with a modern sensibility and an uncompromising eye for quality.</p>
+        <p class="about-para">As a proprietorship firm rooted in Rajasthan's rich handicraft tradition, we manufacture and wholesale premium wooden furniture, home décor, and decorative art for clients across India and across the globe.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">🌱</span>
+            <div>
+              <h4>Sustainable Sourcing</h4>
+              <p>All timber is responsibly sourced and kiln-dried to reduce environmental impact.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🤝</span>
+            <div>
+              <h4>Artisan Community</h4>
+              <p>We directly employ and support local craftsmen, keeping traditional skills alive.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🌍</span>
+            <div>
+              <h4>Export Excellence</h4>
+              <p>Export-quality packaging, compliance documentation, and on-time delivery guaranteed.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY US ========== -->
+  <section class="section why-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow reveal-fade">Why Clients Choose Us</span>
+        <h2 class="section-title reveal-up">The Takshila Difference</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal-up">
+          <div class="why-icon">🔧</div>
+          <h3>100% Handcrafted</h3>
+          <p>Every product is made by skilled artisans, never mass-produced.</p>
+        </div>
+        <div class="why-card reveal-up delay-1">
+          <div class="why-icon">📏</div>
+          <h3>Custom Dimensions</h3>
+          <p>We manufacture to your exact specifications — size, finish, wood type.</p>
+        </div>
+        <div class="why-card reveal-up delay-2">
+          <div class="why-icon">🚢</div>
+          <h3>Export Ready</h3>
+          <p>Serving buyers in Europe, USA, Middle East &amp; Southeast Asia.</p>
+        </div>
+        <div class="why-card reveal-up delay-3">
+          <div class="why-icon">⚡</div>
+          <h3>Fast Turnaround</h3>
+          <p>Efficient production schedules with committed delivery timelines.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <div class="why-icon">💰</div>
+          <h3>Wholesale Pricing</h3>
+          <p>Direct manufacturer pricing — no middlemen, maximum value.</p>
+        </div>
+        <div class="why-card reveal-up delay-1">
+          <div class="why-icon">🛡️</div>
+          <h3>Quality Assured</h3>
+          <p>Multi-stage quality inspection before every order is dispatched.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow reveal-fade">Craftsmanship in Focus</span>
+        <h2 class="section-title reveal-up">Gallery</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item tall reveal-up" style="background:linear-gradient(135deg,#5C3D1E,#9B6B3A 50%,#D4A96E);">
+          <div class="gall-icon">🪑</div>
+          <div class="gall-label">Dining Collection</div>
+        </div>
+        <div class="gallery-item reveal-up delay-1" style="background:linear-gradient(135deg,#3A2C1E,#6B4F35 50%,#B8906A);">
+          <div class="gall-icon">🗄️</div>
+          <div class="gall-label">Heritage Storage</div>
+        </div>
+        <div class="gallery-item reveal-up delay-2" style="background:linear-gradient(135deg,#2C3E2D,#506B44 50%,#8BAF7A);">
+          <div class="gall-icon">🌿</div>
+          <div class="gall-label">Garden Series</div>
+        </div>
+        <div class="gallery-item wide reveal-up delay-1" style="background:linear-gradient(135deg,#7A4A20,#B87A40 50%,#E0B870);">
+          <div class="gall-icon">🏺</div>
+          <div class="gall-label">Art &amp; Décor Pieces</div>
+        </div>
+        <div class="gallery-item reveal-up delay-3" style="background:linear-gradient(135deg,#4A3520,#7A5C3A 50%,#C4956A);">
+          <div class="gall-icon">🎨</div>
+          <div class="gall-label">Wall Art</div>
+        </div>
+        <div class="gallery-item reveal-up delay-2" style="background:linear-gradient(135deg,#6B3E20,#A86B40 50%,#D9A870);">
+          <div class="gall-icon">🏨</div>
+          <div class="gall-label">Hotel Furniture</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow reveal-fade">Client Stories</span>
+        <h2 class="section-title reveal-up">What Our Clients Say</h2>
+      </div>
+      <div class="testimonials-carousel" id="testimonialsCarousel">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Exceptional quality furniture for our 40-room boutique hotel. The craftsmanship is unmatched and delivery was on time. Will definitely reorder."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">RK</div>
+              <div>
+                <strong>Rajesh Kumar</strong>
+                <span>Hotel Owner, Jaipur</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"We import wooden décor from Takshila for our stores in Germany. The export packaging is perfect and every piece looks exactly as shown. Great team."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">MH</div>
+              <div>
+                <strong>Michael Hoffmann</strong>
+                <span>Importer, Frankfurt, Germany</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Custom orders turned around in 3 weeks! The carved wall panels we ordered for our restaurant are absolutely stunning. Clients compliment them every day."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">PS</div>
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>Restaurant Owner, Mumbai</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Best wholesale furniture supplier in Rajasthan. Competitive pricing, consistent quality, and the artisans are truly skilled. Highly recommended for bulk buyers."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">AS</div>
+              <div>
+                <strong>Ahmed Al-Sayed</strong>
+                <span>Furniture Dealer, Dubai</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-nav">
+        <button class="testi-prev" id="testiPrev">←</button>
+        <div class="testi-dots" id="testiDots"></div>
+        <button class="testi-next" id="testiNext">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="section faq-section">
+    <div class="container faq-container">
+      <div class="section-header">
+        <span class="section-eyebrow reveal-fade">Got Questions?</span>
+        <h2 class="section-title reveal-up">Frequently Asked</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal-up">
+          <button class="faq-q">What is the minimum order quantity? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>MOQ varies by product — generally 3 to 50 pieces depending on the item. Custom orders are flexible. Contact us for details on your specific requirement.</p></div>
+        </div>
+        <div class="faq-item reveal-up delay-1">
+          <button class="faq-q">Do you export internationally? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes! We regularly export to Europe, USA, UAE, UK, Australia, and Southeast Asia. We handle all documentation including GST, export invoices, and packaging compliance.</p></div>
+        </div>
+        <div class="faq-item reveal-up delay-2">
+          <button class="faq-q">Can I request custom sizes and designs? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Absolutely. Custom manufacturing is our specialty. Share your design sketch, dimensions, wood type preference, and desired finish — we'll provide a sample first.</p></div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-q">What types of wood do you work with? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>We primarily work with sheesham (Indian rosewood), teak, mango, acacia, and pine. All wood is sustainably sourced and kiln-dried for stability and longevity.</p></div>
+        </div>
+        <div class="faq-item reveal-up delay-1">
+          <button class="faq-q">How long does production take? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Standard items ship within 7–15 working days. Custom or bulk orders take 3–6 weeks depending on complexity and quantity. We provide detailed timelines before order confirmation.</p></div>
+        </div>
+        <div class="faq-item reveal-up delay-2">
+          <button class="faq-q">Is a product catalogue available? <span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes. Contact us via WhatsApp or the enquiry form and we'll send our latest digital catalogue with pricing, product specs, and finish options within 24 hours.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-grid">
+      <div class="contact-info reveal-left">
+        <span class="section-eyebrow">Let's Work Together</span>
+        <h2 class="section-title left">Get In Touch</h2>
+        <p>Ready to place an order, request a catalogue, or get a custom quote? Reach out — we typically respond within 4 hours.</p>
+        <div class="contact-details">
+          <a href="tel:+918619967473" class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Call Us</strong>
+              <span>+91 86199 67473</span>
+            </div>
+          </a>
+          <a href="mailto:info@takshilaenterprise.com" class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <strong>Email Us</strong>
+              <span>info@takshilaenterprise.com</span>
+            </div>
+          </a>
+          <a href="https://wa.me/918619967473" target="_blank" class="contact-item whatsapp">
+            <span class="contact-icon">💬</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>Chat with us directly</span>
+            </div>
+          </a>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Factory Address</strong>
+              <span>Bhandu, Jodhpur, Rajasthan, India – 342001</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-hours">
+          <strong>Business Hours</strong>
+          <span>Mon – Sat: 9:00 AM – 7:00 PM IST</span>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal-right">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name *</label>
+              <input type="text" placeholder="Full Name" required />
+            </div>
+            <div class="form-group">
+              <label>Company / Business</label>
+              <input type="text" placeholder="Company Name" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone / WhatsApp *</label>
+              <input type="tel" placeholder="+91 99999 99999" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="yourmailaddress@gmail.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Country</label>
+            <select>
+              <option>India</option>
+              <option>Germany</option>
+              <option>USA</option>
+              <option>UAE</option>
+              <option>UK</option>
+              <option>Australia</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Products Interested In</label>
+            <input type="text" placeholder="e.g. Dining Tables, Wall Décor, Custom Orders..." />
+          </div>
+          <div class="form-group">
+            <label>Your Message *</label>
+            <textarea rows="4" placeholder="Tell us about your requirements, quantities, customization needs..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full magnetic">Send Enquiry →</button>
+          <p class="form-note">We'll respond within 4 hours. Your information is confidential.</p>
+        </form>
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <div class="success-icon">✓</div>
+          <h3>Enquiry Sent!</h3>
+          <p>Thank you! We'll get back to you within 4 hours on WhatsApp or Email.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-t">T</span><span class="logo-text">AKSHILA</span></div>
+        <p>Premium handcrafted wooden furniture &amp; décor from the artisan heartland of Jodhpur, Rajasthan. Wholesale &amp; Export specialists since 2015.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="https://wa.me/918619967473" aria-label="WhatsApp">💬</a>
+          <a href="mailto:info@takshilaenterprise.com" aria-label="Email">✉️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Dining Furniture</a></li>
+          <li><a href="#products">Wall Décor</a></li>
+          <li><a href="#products">Storage &amp; Cabinets</a></li>
+          <li><a href="#products">Hotel Furniture</a></li>
+          <li><a href="#products">Garden Furniture</a></li>
+          <li><a href="#products">Custom Orders</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#manufacturing">Craft Process</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Get Quote</a></li>
+          <li><a href="#contact">Request Catalogue</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 Bhandu, Jodhpur, Rajasthan</li>
+          <li>📞 <a href="tel:+918619967473">+91 86199 67473</a></li>
+          <li>✉️ <a href="mailto:info@takshilaenterprise.com">info@takshilaenterprise.com</a></li>
+          <li>💬 <a href="https://wa.me/918619967473" target="_blank">WhatsApp Chat</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Takshila Enterprise, Jodhpur, Rajasthan. All Rights Reserved.</p>
+      <p>Handcrafted with ❤️ in India</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/918619967473?text=Hello%2C%20I%20am%20interested%20in%20your%20products" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    💬
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
